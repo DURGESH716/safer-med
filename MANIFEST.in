@@ -1,0 +1,4 @@
+include LICENSE README.md CITATION.cff CHANGELOG.md
+recursive-include src/safer_med/project *
+recursive-include tests *.py
+global-exclude __pycache__ *.pyc

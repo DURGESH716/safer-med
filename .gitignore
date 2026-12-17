@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# never commit data, models or MIMIC-derived text
+datasets/
+models/
+results*/
+*.log
+torchinductor_*/
